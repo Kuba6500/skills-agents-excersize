@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block title %}Witaj {{ user_name }}{% endblock %}
+
+{% block content %}
+  <p>Witaj {{ user_name }},</p>
+  <p>Dziękujemy za rejestrację. Aktywuj konto klikając poniższy link:</p>
+  <p><a href="{{ activation_link }}">Aktywuj konto</a></p>
+  <p>Jeśli masz pytania, napisz: {{ support_email }}</p>
+{% endblock %}

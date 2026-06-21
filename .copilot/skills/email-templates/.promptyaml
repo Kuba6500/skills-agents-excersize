@@ -1,0 +1,17 @@
+name: email-templates
+description: Skill wspierający tworzenie i testowanie szablonów wiadomości (HTML i plain-text).
+topics:
+  - templates
+  - jinja2
+  - email
+  - testing
+applyTo:
+  - path: "**/templates/**"
+  - path: "**/*template*.py"
+  - path: "**/mailer/templates/**"
+languageDetection:
+  preferredLanguage: python
+  patterns:
+    - "{{"
+    - "{%"
+    - "mailto:"
